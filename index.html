@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aluguel de Brinquedos e Mesas Temáticas</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="/_sdk/element_sdk.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;family=Fredoka+One&amp;display=swap" rel="stylesheet">
@@ -105,7 +104,6 @@
     }
   </style>
   <style>@view-transition { navigation: auto; }</style>
-  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
  </head>
  <body class="h-full font-body overflow-auto" style="background: #FAFAFA;"><!-- Promo Banner -->
   <div class="promo-banner py-2 text-center">
@@ -125,88 +123,114 @@
     </div><a href="#contato" class="btn-primary px-4 py-2 rounded-full font-bold text-gray-800 text-sm md:text-base pulse-glow"> 📞 Fale Conosco </a>
    </div>
   </header><!-- Hero Section -->
-  <section class="hero-bg relative overflow-hidden"><!-- Decorative Elements -->
-   <div class="decorative-circle w-64 h-64 bg-yellow-400 -top-20 -left-20" style="position: absolute;"></div>
-   <div class="decorative-circle w-48 h-48 bg-cyan-400 top-40 -right-10" style="position: absolute;"></div>
-   <div class="decorative-circle w-32 h-32 bg-green-400 bottom-20 left-1/4" style="position: absolute;"></div>
-   <div class="max-w-7xl mx-auto px-4 py-8 md:py-16">
-    <div class="grid md:grid-cols-2 gap-8 items-center"><!-- Hero Content -->
-     <div class="text-center md:text-left z-10 relative">
-      <div class="inline-block badge-promo text-white px-4 py-1 rounded-full text-sm font-bold mb-4">
-       ⭐ Brinquedos Novos e Higienizados
-      </div>
-      <h2 id="hero-title" class="font-display text-3xl md:text-5xl lg:text-6xl text-gray-800 leading-tight mb-4">Diversão Garantida para sua <span class="gradient-text">Festa!</span></h2>
-      <p id="hero-subtitle" class="text-lg md:text-xl text-gray-600 mb-6 font-semibold">Aluguel de mesas temáticas e brinquedos para a despreocupação dos pais e diversão da criançada! 🎈</p><!-- Trust Badges -->
-      <div class="flex flex-wrap justify-center md:justify-start gap-4 mb-8">
-       <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-md"><span class="text-2xl">✨</span> <span class="text-sm font-bold text-gray-700">100% Higienizados</span>
-       </div>
-       <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-md"><span class="text-2xl">🛡️</span> <span class="text-sm font-bold text-gray-700">Segurança Total</span>
-       </div>
-       <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-md"><span class="text-2xl">🚚</span> <span class="text-sm font-bold text-gray-700">Entrega Rápida</span>
-       </div>
-      </div><a href="#produtos" id="cta-button" class="btn-primary inline-block px-8 py-4 rounded-full font-bold text-xl text-gray-800 pulse-glow"> 🎁 Ver Produtos e Preços </a>
-     </div><!-- Hero Slider -->
-     <div class="relative">
-      <div class="bg-white rounded-3xl shadow-2xl p-4 overflow-hidden">
-       <div id="slider" class="relative h-64 md:h-80 rounded-2xl overflow-hidden">
-        <div id="slide-container" class="slide-container h-full"><!-- Slide 1 - Cama Elástica -->
-         <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-cyan-50 to-cyan-100 p-6">
-          <div class="text-center">
-           <div class="text-8xl mb-4">
-            🎪
-           </div>
-           <h3 class="font-display text-2xl text-gray-800">Cama Elástica</h3>
-           <p class="text-cyan-600 font-bold text-3xl mt-2">R$ 130</p>
+  <section class="hero-bg relative overflow-hidden mt-[-10px]">
+    <div class="decorative-circle w-64 h-64 bg-yellow-400 -top-20 -left-20"></div>
+    <div class="decorative-circle w-32 h-32 sm:w-48 sm:h-48 bg-cyan-400 top-24 -right-10 absolute"></div>
+    <div class="decorative-circle w-24 h-24 sm:w-32 sm:h-32 bg-green-400 bottom-16 left-1/4 absolute"></div>
+
+    <div class="max-w-7xl mx-auto px-4 py-10 sm:py-14 lg:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+        <div class="text-center md:text-left z-10 relative">
+          <div class="inline-block badge-promo text-white px-4 py-1 rounded-full text-xs sm:text-sm font-bold mb-4">
+            ⭐ Brinquedos Novos e Higienizados
           </div>
-         </div><!-- Slide 2 - Casa das Bolinhas -->
-         <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-yellow-50 to-yellow-100 p-6">
-          <div class="text-center">
-           <div class="text-8xl mb-4">
-            🎾
-           </div>
-           <h3 class="font-display text-2xl text-gray-800">Casa das Bolinhas</h3>
-           <p class="text-yellow-600 font-bold text-3xl mt-2">Consulte!</p>
+
+          <h2 id="hero-title" class="font-display text-2xl sm:text-4xl lg:text-6xl text-gray-800 leading-tight mb-4">
+            Diversão Garantida para sua <span class="gradient-text">Festa!</span>
+          </h2>
+
+          <p id="hero-subtitle" class="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 font-semibold">
+            Aluguel de mesas temáticas e brinquedos para a tranquilidade dos pais e alegria da criançada 🎈
+          </p>
+
+          <div class="flex flex-wrap justify-center md:justify-start gap-3 mb-8">
+            <div class="flex items-center gap-2 bg-white px-4 py-2 lg:py-4 rounded-full shadow-md">
+              <span class="text-xl">✨</span>
+              <span class="text-xs sm:text-sm font-bold text-gray-700">100% Higienizados</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white px-4 py-2 lg:py-4 rounded-full shadow-md">
+              <span class="text-xl">🛡️</span>
+              <span class="text-xs sm:text-sm font-bold text-gray-700">Segurança Total</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white px-4 py-2 lg:py-4 rounded-full shadow-md">
+              <span class="text-xl">🚚</span>
+              <span class="text-xs sm:text-sm font-bold text-gray-700">Entrega Rápida</span>
+            </div>
           </div>
-         </div><!-- Slide 3 - Mesa Astronauta -->
-         <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-purple-50 to-purple-100 p-6">
-          <div class="text-center">
-           <div class="text-8xl mb-4">
-            🚀
-           </div>
-           <h3 class="font-display text-2xl text-gray-800">Mesa Astronauta</h3>
-           <p class="text-purple-600 font-bold text-3xl mt-2">R$ 100</p>
-          </div>
-         </div><!-- Slide 4 - Mesa Moana -->
-         <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-teal-50 to-teal-100 p-6">
-          <div class="text-center">
-           <div class="text-8xl mb-4">
-            🌺
-           </div>
-           <h3 class="font-display text-2xl text-gray-800">Mesa Moana</h3>
-           <p class="text-teal-600 font-bold text-3xl mt-2">R$ 100</p>
-          </div>
-         </div><!-- Slide 5 - Toy Story -->
-         <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-blue-50 to-blue-100 p-6">
-          <div class="text-center">
-           <div class="text-8xl mb-4">
-            🤠
-           </div>
-           <h3 class="font-display text-2xl text-gray-800">Kit Toy Story</h3>
-           <p class="text-blue-600 font-bold text-lg mt-2">Festa na Casa do Andy!</p>
-          </div>
-         </div>
+
+          <a href="#produtos" id="cta-button"
+            class="btn-primary inline-block px-6 sm:px-8 py-3 sm:py-4 lg:px-10 lg:py-5 rounded-full font-bold text-lg sm:text-xl text-gray-800 pulse-glow">
+            🎁 Ver Produtos e Preços
+          </a>
         </div>
-       </div><!-- Slider Dots -->
-       <div id="slider-dots" class="flex justify-center gap-2 mt-4"><button class="w-3 h-3 rounded-full bg-cyan-500 transition-all" data-slide="0"></button> <button class="w-3 h-3 rounded-full bg-gray-300 transition-all" data-slide="1"></button> <button class="w-3 h-3 rounded-full bg-gray-300 transition-all" data-slide="2"></button> <button class="w-3 h-3 rounded-full bg-gray-300 transition-all" data-slide="3"></button> <button class="w-3 h-3 rounded-full bg-gray-300 transition-all" data-slide="4"></button>
-       </div>
-      </div><!-- Floating Badge -->
-      <div class="absolute -top-4 -right-4 bg-red-500 text-white px-4 py-2 rounded-full font-bold text-sm transform rotate-12 shadow-lg float-animation">
-       GARANTA JÁ SUA VAGA! 🎯
+
+        <div class="relative">
+          <div class="bg-white rounded-3xl shadow-2xl p-3 sm:p-4 overflow-hidden">
+            <div id="slider" class="relative h-56 sm:h-72 md:h-80 rounded-2xl overflow-hidden">
+              <div id="slide-container" class="slide-container h-full flex">
+
+                <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-cyan-50 to-cyan-100 p-4">
+                  <div class="text-center">
+                    <div class="text-6xl sm:text-7xl mb-3">🎪</div>
+                    <h3 class="font-display text-xl sm:text-2xl text-gray-800">Cama Elástica</h3>
+                    <p class="text-cyan-600 font-bold text-2xl sm:text-3xl mt-2">R$ 130</p>
+                  </div>
+                </div>
+
+                <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-yellow-50 to-yellow-100 p-4">
+                  <div class="text-center">
+                    <div class="text-6xl sm:text-7xl mb-3">🎾</div>
+                    <h3 class="font-display text-xl sm:text-2xl text-gray-800">Casa das Bolinhas</h3>
+                    <p class="text-yellow-600 font-bold text-xl sm:text-2xl mt-2">Consulte</p>
+                  </div>
+                </div>
+
+                <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-purple-50 to-purple-100 p-4">
+                  <div class="text-center">
+                    <div class="text-6xl sm:text-7xl mb-3">🚀</div>
+                    <h3 class="font-display text-xl sm:text-2xl text-gray-800">Mesa Astronauta</h3>
+                    <p class="text-purple-600 font-bold text-2xl sm:text-3xl mt-2">R$ 100</p>
+                  </div>
+                </div>
+
+                <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-teal-50 to-teal-100 p-4">
+                  <div class="text-center">
+                    <div class="text-6xl sm:text-7xl mb-3">🌺</div>
+                    <h3 class="font-display text-xl sm:text-2xl text-gray-800">Mesa Moana</h3>
+                    <p class="text-teal-600 font-bold text-2xl sm:text-3xl mt-2">R$ 100</p>
+                  </div>
+                </div>
+
+                <div class="min-w-full h-full flex items-center justify-center bg-gradient-to-br from-blue-50 to-blue-100 p-4">
+                  <div class="text-center">
+                    <div class="text-6xl sm:text-7xl mb-3">🤠</div>
+                    <h3 class="font-display text-xl sm:text-2xl text-gray-800">Kit Toy Story</h3>
+                    <p class="text-blue-600 font-bold text-sm sm:text-lg mt-2">Festa na Casa do Andy</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <div id="slider-dots" class="flex justify-center gap-2 mt-4">
+              <button class="w-3 h-3 rounded-full bg-cyan-500"></button>
+              <button class="w-3 h-3 rounded-full bg-gray-300"></button>
+              <button class="w-3 h-3 rounded-full bg-gray-300"></button>
+              <button class="w-3 h-3 rounded-full bg-gray-300"></button>
+              <button class="w-3 h-3 rounded-full bg-gray-300"></button>
+            </div>
+          </div>
+
+          <div class="absolute -top-3 -right-3 bg-red-500 text-white px-3 py-1 rounded-full font-bold text-xs sm:text-sm rotate-12 shadow-lg float-animation">
+            GARANTA JÁ SUA VAGA 🎯
+          </div>
+        </div>
+
       </div>
-     </div>
     </div>
-   </div>
-  </section><!-- Products Section -->
+  </section>
+
   <section id="produtos" class="section-bg py-16">
    <div class="max-w-7xl mx-auto px-4">
     <div class="text-center mb-12">
@@ -370,23 +394,7 @@
    </div>
   </footer>
   <script>
-    // Default configuration
-    const defaultConfig = {
-      business_name: 'Kids Party',
-      hero_title: 'Diversão Garantida para sua Festa!',
-      hero_subtitle: 'Aluguel de mesas temáticas e brinquedos para a despreocupação dos pais e diversão da criançada! 🎈',
-      whatsapp_number: '(00) 00000-0000',
-      cta_button_text: '🎁 Ver Produtos e Preços',
-      background_color: '#E0F7FA',
-      surface_color: '#FFFFFF',
-      text_color: '#1F2937',
-      primary_action_color: '#FFD600',
-      secondary_action_color: '#00BCD4',
-      font_family: 'Nunito',
-      font_size: 16
-    };
-
-    let config = { ...defaultConfig };
+    
 
     // Slider functionality
     let currentSlide = 0;
@@ -429,171 +437,8 @@
       dot.addEventListener('click', () => goToSlide(index));
     });
     sliderInterval = setInterval(nextSlide, 4000);
-
-    // Element SDK initialization
-    async function onConfigChange(cfg) {
-      const customFont = cfg.font_family || defaultConfig.font_family;
-      const baseFontStack = 'Nunito, sans-serif';
-      const displayFontStack = 'Fredoka One, cursive';
-      
-      // Update text content
-      const businessName = document.getElementById('business-name');
-      if (businessName) {
-        businessName.textContent = cfg.business_name || defaultConfig.business_name;
-        businessName.style.fontFamily = `${customFont}, ${displayFontStack}`;
-      }
-      
-      const footerName = document.getElementById('footer-name');
-      if (footerName) {
-        footerName.textContent = cfg.business_name || defaultConfig.business_name;
-        footerName.style.fontFamily = `${customFont}, ${displayFontStack}`;
-      }
-      
-      const heroTitle = document.getElementById('hero-title');
-      if (heroTitle) {
-        const title = cfg.hero_title || defaultConfig.hero_title;
-        heroTitle.innerHTML = title.includes('Festa') 
-          ? title.replace('Festa', '<span class="gradient-text">Festa</span>') 
-          : title;
-        heroTitle.style.fontFamily = `${customFont}, ${displayFontStack}`;
-      }
-      
-      const heroSubtitle = document.getElementById('hero-subtitle');
-      if (heroSubtitle) {
-        heroSubtitle.textContent = cfg.hero_subtitle || defaultConfig.hero_subtitle;
-        heroSubtitle.style.fontFamily = `${customFont}, ${baseFontStack}`;
-      }
-      
-      const whatsappDisplay = document.getElementById('whatsapp-display');
-      if (whatsappDisplay) {
-        whatsappDisplay.textContent = cfg.whatsapp_number || defaultConfig.whatsapp_number;
-      }
-      
-      const ctaButton = document.getElementById('cta-button');
-      if (ctaButton) {
-        ctaButton.textContent = cfg.cta_button_text || defaultConfig.cta_button_text;
-      }
-      
-      // Update WhatsApp link
-      const whatsappLink = document.getElementById('whatsapp-link');
-      if (whatsappLink) {
-        const number = (cfg.whatsapp_number || defaultConfig.whatsapp_number).replace(/\D/g, '');
-        whatsappLink.href = `https://wa.me/55${number}?text=Olá! Gostaria de fazer uma reserva de brinquedos para festa!`;
-      }
-      
-      // Apply font size scaling
-      const baseSize = cfg.font_size || defaultConfig.font_size;
-      document.body.style.fontSize = `${baseSize}px`;
-      
-      // Apply colors
-      const primaryAction = cfg.primary_action_color || defaultConfig.primary_action_color;
-      const secondaryAction = cfg.secondary_action_color || defaultConfig.secondary_action_color;
-      const bgColor = cfg.background_color || defaultConfig.background_color;
-      const surfaceColor = cfg.surface_color || defaultConfig.surface_color;
-      const textColor = cfg.text_color || defaultConfig.text_color;
-      
-      // Apply to primary buttons
-      document.querySelectorAll('.btn-primary').forEach(btn => {
-        btn.style.background = `linear-gradient(135deg, ${primaryAction} 0%, ${primaryAction}dd 100%)`;
-        btn.style.color = textColor;
-      });
-      
-      // Apply background color to hero sections
-      document.querySelectorAll('.hero-bg').forEach(el => {
-        el.style.background = `linear-gradient(135deg, ${bgColor} 0%, ${bgColor}ee 50%, ${bgColor}dd 100%)`;
-      });
-      
-      // Apply surface color to cards
-      document.querySelectorAll('.card-hover, .bg-white').forEach(el => {
-        if (!el.closest('footer')) {
-          el.style.backgroundColor = surfaceColor;
-        }
-      });
-      
-      // Apply text color
-      document.querySelectorAll('h2, h3, p').forEach(el => {
-        if (!el.closest('footer') && !el.classList.contains('gradient-text')) {
-          el.style.color = textColor;
-        }
-      });
-    }
-
-    function mapToCapabilities(cfg) {
-      return {
-        recolorables: [
-          {
-            get: () => cfg.background_color || defaultConfig.background_color,
-            set: (value) => {
-              cfg.background_color = value;
-              window.elementSdk.setConfig({ background_color: value });
-            }
-          },
-          {
-            get: () => cfg.surface_color || defaultConfig.surface_color,
-            set: (value) => {
-              cfg.surface_color = value;
-              window.elementSdk.setConfig({ surface_color: value });
-            }
-          },
-          {
-            get: () => cfg.text_color || defaultConfig.text_color,
-            set: (value) => {
-              cfg.text_color = value;
-              window.elementSdk.setConfig({ text_color: value });
-            }
-          },
-          {
-            get: () => cfg.primary_action_color || defaultConfig.primary_action_color,
-            set: (value) => {
-              cfg.primary_action_color = value;
-              window.elementSdk.setConfig({ primary_action_color: value });
-            }
-          },
-          {
-            get: () => cfg.secondary_action_color || defaultConfig.secondary_action_color,
-            set: (value) => {
-              cfg.secondary_action_color = value;
-              window.elementSdk.setConfig({ secondary_action_color: value });
-            }
-          }
-        ],
-        borderables: [],
-        fontEditable: {
-          get: () => cfg.font_family || defaultConfig.font_family,
-          set: (value) => {
-            cfg.font_family = value;
-            window.elementSdk.setConfig({ font_family: value });
-          }
-        },
-        fontSizeable: {
-          get: () => cfg.font_size || defaultConfig.font_size,
-          set: (value) => {
-            cfg.font_size = value;
-            window.elementSdk.setConfig({ font_size: value });
-          }
-        }
-      };
-    }
-
-    function mapToEditPanelValues(cfg) {
-      return new Map([
-        ['business_name', cfg.business_name || defaultConfig.business_name],
-        ['hero_title', cfg.hero_title || defaultConfig.hero_title],
-        ['hero_subtitle', cfg.hero_subtitle || defaultConfig.hero_subtitle],
-        ['whatsapp_number', cfg.whatsapp_number || defaultConfig.whatsapp_number],
-        ['cta_button_text', cfg.cta_button_text || defaultConfig.cta_button_text]
-      ]);
-    }
-
-    // Initialize SDK
-    if (window.elementSdk) {
-      window.elementSdk.init({
-        defaultConfig,
-        onConfigChange,
-        mapToCapabilities,
-        mapToEditPanelValues
-      });
-    }
+    
+    
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c1fe196f6e4f63f',t:'MTc2OTA5MzYxMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ </body>
 </html>
